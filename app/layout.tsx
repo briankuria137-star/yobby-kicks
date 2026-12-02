@@ -3,21 +3,16 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://yobby-kicks.vercel.app"),
-  title: "Online Store | Quality Products",
+  title: "Yobby Kicks | Second-hand Shoes in Mwihoko, Kenya",
   description:
-    "Browse quality products from our online store. Explore our collection and order conveniently via WhatsApp.",
-  keywords: [
-    "online store",
-    "quality products",
-    "online shopping",
-    "Kenya"
-  ],
+    "Shop second-hand shoes for men, women and kids at Yobby Kicks in Mwihoko, Kenya. Browse available pairs and order via WhatsApp.",
+  alternates: { canonical: "/" },
   openGraph: {
-    title: "Online Store | Quality Products",
+    title: "Yobby Kicks | Second-hand Shoes in Mwihoko, Kenya",
     description:
-      "Quality products, conveniently available online.",
-    url: "https://yobby-kicks.vercel.app",
-    siteName: "Online Store",
+      "Shop second-hand shoes for men, women and kids at Yobby Kicks in Mwihoko, Kenya. Browse available pairs and order via WhatsApp.",
+    url: "https://yobby-kicks.vercel.app/",
+    siteName: "Yobby Kicks",
     type: "website",
     locale: "en_KE"
   },
