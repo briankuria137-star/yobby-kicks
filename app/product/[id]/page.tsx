@@ -102,9 +102,8 @@ export default async function ProductPage({
       availability: product.status === "available" && product.stock_quantity > 0
         ? "https://schema.org/InStock"
         : "https://schema.org/OutOfStock",
-      itemCondition: product.condition === "new"
-        ? "https://schema.org/NewCondition"
-        : "https://schema.org/UsedCondition",
+      ...(product.condition === "new" ? { itemCondition: "https://schema.org/NewCondition" } :
+        ["excellent", "good", "fair"].includes(product.condition) ? { itemCondition: "https://schema.org/UsedCondition" } : {}),
     },
   };
 
